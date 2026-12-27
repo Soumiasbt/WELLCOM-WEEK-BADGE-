@@ -7,7 +7,7 @@
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
 
   <style>
     :root {
@@ -16,14 +16,14 @@
       --lilac-ash: #AAA0BB;
       --bright-lavender: #B57DDA;
       --french-blue: #41478B;
-      --deep-ink: #1B1F4A;
+      --deep-ink: #171A3D;
     }
 
     body {
       font-family: 'Inter', system-ui, -apple-system, sans-serif;
       background:
-        radial-gradient(circle at 14% 12%, rgba(181, 125, 218, 0.2), transparent 44%),
-        radial-gradient(circle at 88% 84%, rgba(65, 71, 139, 0.34), transparent 52%),
+        radial-gradient(circle at 12% 10%, rgba(181, 125, 218, 0.2), transparent 42%),
+        radial-gradient(circle at 88% 85%, rgba(65, 71, 139, 0.35), transparent 50%),
         var(--deep-ink);
       color: var(--porcelain);
       min-height: 100vh;
@@ -37,10 +37,10 @@
     .badge-a6 {
       width: 105mm;
       height: 148mm;
-      border-radius: 7mm;
+      border-radius: 6.5mm;
       position: relative;
       overflow: hidden;
-      box-shadow: 0 28px 65px rgba(10, 12, 34, 0.6), 0 0 0 1px rgba(255, 255, 246, 0.16);
+      box-shadow: 0 26px 60px rgba(8, 10, 28, 0.6), 0 0 0 1px rgba(255, 255, 246, 0.16);
       user-select: none;
     }
 
@@ -58,22 +58,22 @@
       background:
         radial-gradient(circle at 82% 16%, rgba(181, 125, 218, 0.72) 0%, transparent 48%),
         radial-gradient(circle at 18% 88%, rgba(65, 71, 139, 0.96) 0%, transparent 62%),
-        linear-gradient(155deg, #41478B 0%, #2B3066 52%, #1B1F4A 100%);
+        linear-gradient(155deg, #41478B 0%, #2A2F63 54%, #171A3D 100%);
       color: var(--porcelain);
     }
 
     .theme-lavender-glow {
       background:
-        radial-gradient(circle at 20% 14%, rgba(255, 255, 246, 0.75) 0%, transparent 42%),
-        radial-gradient(circle at 85% 76%, rgba(65, 71, 139, 0.88) 0%, transparent 58%),
+        radial-gradient(circle at 20% 14%, rgba(255, 255, 246, 0.72) 0%, transparent 42%),
+        radial-gradient(circle at 85% 76%, rgba(65, 71, 139, 0.9) 0%, transparent 58%),
         linear-gradient(145deg, #B57DDA 0%, #7C6AB0 52%, #41478B 100%);
       color: var(--porcelain);
     }
 
-    .theme-bone-minimal {
+    .theme-porcelain-light {
       background:
-        radial-gradient(circle at 88% 14%, rgba(181, 125, 218, 0.36) 0%, transparent 52%),
-        radial-gradient(circle at 14% 92%, rgba(170, 160, 187, 0.52) 0%, transparent 58%),
+        radial-gradient(circle at 88% 14%, rgba(181, 125, 218, 0.34) 0%, transparent 52%),
+        radial-gradient(circle at 14% 92%, rgba(170, 160, 187, 0.5) 0%, transparent 58%),
         linear-gradient(160deg, var(--porcelain) 0%, var(--bone) 65%, #D8D0C1 100%);
       color: var(--french-blue);
     }
@@ -131,22 +131,18 @@
         page-break-after: auto;
         break-after: auto;
       }
-
-      .punch-hole {
-        display: none !important;
-      }
     }
   </style>
 </head>
 <body class="antialiased selection:bg-[#B57DDA]/35 selection:text-[#FFFFF6]">
 
-  <!-- Header -->
-  <header class="no-print border-b border-white/10 bg-[#1B1F4A]/90 backdrop-blur-md sticky top-0 z-40">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-3.5 flex flex-wrap items-center justify-between gap-3">
+  <!-- Header Toolbar -->
+  <header class="no-print border-b border-white/10 bg-[#171A3D]/95 backdrop-blur-md sticky top-0 z-40">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-3">
       <div class="flex items-center gap-3">
-        <div class="w-9 h-9 rounded-xl bg-[#41478B] border border-[#B57DDA]/45 flex items-center justify-center text-[#FFFFF6]">
-          <!-- Embedded AXIUM geometric mark (strictly proportional) -->
-          <svg viewBox="0 0 100 100" preserveAspectRatio="xMidYMid meet" class="w-6 h-6 shrink-0" fill="currentColor" aria-hidden="true">
+        <div class="w-9 h-9 rounded-xl bg-[#41478B] border border-[#B57DDA]/50 flex items-center justify-center text-[#FFFFF6] shrink-0">
+          <!-- Exact AXIUM geometric mark (strictly proportional) -->
+          <svg viewBox="0 0 100 100" preserveAspectRatio="xMidYMid meet" class="w-6 h-6" fill="currentColor" aria-hidden="true">
             <path fill-rule="evenodd" d="M 12 18 H 31 A 19 19 0 0 0 69 18 H 88 A 38 38 0 0 1 71 50 A 38 38 0 0 1 88 82 H 69 A 19 19 0 0 0 31 82 H 12 A 38 38 0 0 1 29 50 A 38 38 0 0 1 12 18 Z" />
             <circle cx="50" cy="76" r="8.5" />
           </svg>
@@ -155,41 +151,45 @@
           <h1 class="font-display font-bold text-base sm:text-lg tracking-tight text-[#FFFFF6]">
             AXIUM <span class="text-[#B57DDA]">Welcome Week Badges</span>
           </h1>
-          <p class="text-xs text-[#E8E2D4]/75">Pure Canvas 2D A6 Export (1240 × 1748 px • 300 DPI)</p>
+          <p class="text-[11px] sm:text-xs text-[#E8E2D4]/75">Sandbox-Safe Canvas 2D A6 Exporter • 1240 × 1748 px (300 DPI)</p>
         </div>
       </div>
 
       <div class="flex flex-wrap items-center gap-2">
         <button id="exportFrontBtn" type="button"
-          class="px-3 py-2 rounded-xl bg-[#B57DDA] hover:bg-[#c392e4] text-[#1B1F4A] font-semibold text-xs sm:text-sm transition">
-          Export A6 PNG (Front)
+          class="px-3 py-2 rounded-xl bg-[#B57DDA] hover:bg-[#c392e4] text-[#171A3D] font-bold text-xs sm:text-sm transition shadow">
+          Export Front A6
         </button>
         <button id="exportBackBtn" type="button"
           class="px-3 py-2 rounded-xl bg-[#41478B] hover:bg-[#5259a6] text-[#FFFFF6] border border-[#B57DDA]/40 font-semibold text-xs sm:text-sm transition">
-          Export A6 PNG (Back)
+          Export Back A6
+        </button>
+        <button id="exportBothBtn" type="button"
+          class="px-3 py-2 rounded-xl bg-[#272C63] hover:bg-[#353B7D] text-[#FFFFF6] border border-white/15 font-semibold text-xs sm:text-sm transition">
+          Export Both
         </button>
         <button id="printPdfBtn" type="button"
-          class="px-3 py-2 rounded-xl bg-[#FFFFF6] hover:bg-[#E8E2D4] text-[#1B1F4A] font-semibold text-xs sm:text-sm transition">
-          Print / Save A6 PDF
+          class="px-3 py-2 rounded-xl bg-[#FFFFF6] hover:bg-[#E8E2D4] text-[#171A3D] font-semibold text-xs sm:text-sm transition">
+          Print / Save PDF
         </button>
         <button id="openBatchBtn" type="button"
-          class="px-3 py-2 rounded-xl bg-[#12152E] hover:bg-[#252A5A] text-[#E8E2D4] border border-white/15 font-semibold text-xs sm:text-sm transition">
-          Batch Export
+          class="px-3 py-2 rounded-xl bg-[#10132C] hover:bg-[#222756] text-[#E8E2D4] border border-white/15 font-semibold text-xs sm:text-sm transition">
+          Batch Gallery
         </button>
       </div>
     </div>
   </header>
 
-  <!-- Main Grid -->
-  <main class="max-w-7xl mx-auto px-4 sm:px-6 py-6 grid grid-cols-1 lg:grid-cols-12 gap-7 items-start">
+  <!-- Main Workspace -->
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 py-6 grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
 
-    <!-- Controls Panel -->
-    <section class="no-print lg:col-span-5 bg-[#23285B]/75 border border-white/10 rounded-2xl p-5 sm:p-6 space-y-5 shadow-2xl">
+    <!-- Left Controls Sidebar -->
+    <section class="no-print lg:col-span-5 bg-[#202452]/80 border border-white/10 rounded-2xl p-5 sm:p-6 space-y-5 shadow-2xl">
       <div class="flex items-center justify-between border-b border-white/10 pb-3 gap-2">
-        <h2 class="font-display font-bold text-sm uppercase tracking-wider text-[#E8E2D4]">Badge Controls</h2>
+        <h2 class="font-display font-bold text-sm uppercase tracking-wider text-[#E8E2D4]">Badge Details</h2>
         <div id="statusToast" role="status" aria-live="polite"
-          class="text-xs font-medium px-2.5 py-1 rounded-lg bg-[#1B1F4A] text-[#B57DDA] border border-[#B57DDA]/30">
-          Ready
+          class="text-xs font-medium px-2.5 py-1 rounded-lg bg-[#171A3D] text-[#B57DDA] border border-[#B57DDA]/30">
+          Ready to export
         </div>
       </div>
 
@@ -198,48 +198,64 @@
         <label for="learnerNameInput" class="block text-xs font-semibold uppercase tracking-wider text-[#AAA0BB] mb-1.5">
           Learner Name
         </label>
-        <input id="learnerNameInput" type="text" value="Amina Benali" placeholder="Enter learner full name"
-          class="w-full rounded-xl bg-[#1B1F4A] border border-white/15 px-3.5 py-2.5 text-sm text-[#FFFFF6] placeholder:text-[#AAA0BB]/50 focus:outline-none focus:border-[#B57DDA]" />
+        <input id="learnerNameInput" type="text" value="Amina Benali" placeholder="Enter participant name"
+          class="w-full rounded-xl bg-[#171A3D] border border-white/15 px-3.5 py-2.5 text-sm text-[#FFFFF6] placeholder:text-[#AAA0BB]/50 focus:outline-none focus:border-[#B57DDA]" />
       </div>
 
-      <!-- Workshop Title & Event Label -->
-      <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-        <div>
-          <label for="workshopTitleInput" class="block text-xs font-semibold uppercase tracking-wider text-[#AAA0BB] mb-1.5">
-            Workshop Title
-          </label>
-          <input id="workshopTitleInput" type="text" value="UI/UX & Design Systems" placeholder="e.g. Intro to AI"
-            class="w-full rounded-xl bg-[#1B1F4A] border border-white/15 px-3.5 py-2.5 text-sm text-[#FFFFF6] placeholder:text-[#AAA0BB]/50 focus:outline-none focus:border-[#B57DDA]" />
-        </div>
+      <!-- Workshop Title -->
+      <div>
+        <label for="workshopTitleInput" class="block text-xs font-semibold uppercase tracking-wider text-[#AAA0BB] mb-1.5">
+          Workshop Title
+        </label>
+        <input id="workshopTitleInput" type="text" value="UI/UX & Design Systems" placeholder="e.g. Intro to AI"
+          class="w-full rounded-xl bg-[#171A3D] border border-white/15 px-3.5 py-2.5 text-sm text-[#FFFFF6] placeholder:text-[#AAA0BB]/50 focus:outline-none focus:border-[#B57DDA]" />
+      </div>
+
+      <!-- Event Label, Club, Role -->
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
         <div>
           <label for="eventLabelInput" class="block text-xs font-semibold uppercase tracking-wider text-[#AAA0BB] mb-1.5">
-            Event Label
+            Event
           </label>
           <input id="eventLabelInput" type="text" value="WELCOME WEEK"
-            class="w-full rounded-xl bg-[#1B1F4A] border border-white/15 px-3.5 py-2.5 text-sm text-[#FFFFF6] placeholder:text-[#AAA0BB]/50 focus:outline-none focus:border-[#B57DDA]" />
+            class="w-full rounded-xl bg-[#171A3D] border border-white/15 px-3 py-2 text-xs text-[#FFFFF6] focus:outline-none focus:border-[#B57DDA]" />
+        </div>
+        <div>
+          <label for="clubNameInput" class="block text-xs font-semibold uppercase tracking-wider text-[#AAA0BB] mb-1.5">
+            Club
+          </label>
+          <input id="clubNameInput" type="text" value="AXIUM"
+            class="w-full rounded-xl bg-[#171A3D] border border-white/15 px-3 py-2 text-xs text-[#FFFFF6] focus:outline-none focus:border-[#B57DDA]" />
+        </div>
+        <div>
+          <label for="roleLabelInput" class="block text-xs font-semibold uppercase tracking-wider text-[#AAA0BB] mb-1.5">
+            Role / Track
+          </label>
+          <input id="roleLabelInput" type="text" value="PARTICIPANT"
+            class="w-full rounded-xl bg-[#171A3D] border border-white/15 px-3 py-2 text-xs text-[#FFFFF6] focus:outline-none focus:border-[#B57DDA]" />
         </div>
       </div>
 
-      <!-- Theme / Palette Selector -->
+      <!-- Theme Selector -->
       <div>
-        <span class="block text-xs font-semibold uppercase tracking-wider text-[#AAA0BB] mb-2">Palette Variant</span>
+        <span class="block text-xs font-semibold uppercase tracking-wider text-[#AAA0BB] mb-2">Theme Variant</span>
         <div class="grid grid-cols-3 gap-2">
           <button type="button" data-theme="theme-french-blue"
             class="theme-btn px-2.5 py-2 rounded-xl text-xs font-semibold border border-[#B57DDA] bg-[#41478B] text-[#FFFFF6] transition">
-            French Blue Editorial
+            French Blue Dark
           </button>
           <button type="button" data-theme="theme-lavender-glow"
-            class="theme-btn px-2.5 py-2 rounded-xl text-xs font-semibold border border-white/15 bg-[#1B1F4A] text-[#E8E2D4] hover:border-[#B57DDA]/60 transition">
-            Bright Lavender Glow
+            class="theme-btn px-2.5 py-2 rounded-xl text-xs font-semibold border border-white/15 bg-[#171A3D] text-[#E8E2D4] hover:border-[#B57DDA]/60 transition">
+            Bright Lavender
           </button>
-          <button type="button" data-theme="theme-bone-minimal"
-            class="theme-btn px-2.5 py-2 rounded-xl text-xs font-semibold border border-white/15 bg-[#1B1F4A] text-[#E8E2D4] hover:border-[#B57DDA]/60 transition">
-            Bone &amp; Lilac Minimal
+          <button type="button" data-theme="theme-porcelain-light"
+            class="theme-btn px-2.5 py-2 rounded-xl text-xs font-semibold border border-white/15 bg-[#171A3D] text-[#E8E2D4] hover:border-[#B57DDA]/60 transition">
+            Porcelain Light
           </button>
         </div>
       </div>
 
-      <!-- Skill Logo Upload + Quick Presets -->
+      <!-- Skill Logo Upload + Presets -->
       <div>
         <div class="flex items-center justify-between mb-1.5">
           <label class="block text-xs font-semibold uppercase tracking-wider text-[#AAA0BB]">
@@ -251,37 +267,45 @@
         </div>
 
         <label id="dropZone" for="skillLogoInput"
-          class="flex flex-col items-center justify-center rounded-xl border border-dashed border-[#B57DDA]/55 bg-[#1B1F4A]/80 hover:bg-[#1B1F4A] px-4 py-3.5 cursor-pointer transition text-center">
+          class="flex flex-col items-center justify-center rounded-xl border border-dashed border-[#B57DDA]/55 bg-[#171A3D]/80 hover:bg-[#171A3D] px-4 py-3 cursor-pointer transition text-center">
           <span class="text-xs font-medium text-[#FFFFF6]">Upload skill logo or drag &amp; drop</span>
-          <span class="text-[11px] text-[#AAA0BB] mt-0.5">Loaded safely as a Data URL for Canvas export</span>
+          <span class="text-[11px] text-[#AAA0BB] mt-0.5">Embedded via Data URL — never taints Canvas export</span>
           <input id="skillLogoInput" type="file" accept=".svg,.png,.jpg,.jpeg,.webp,image/*" class="hidden" />
         </label>
 
         <div class="mt-2.5 flex flex-wrap gap-1.5">
-          <button type="button" data-preset="web" class="preset-btn px-2.5 py-1 rounded-lg text-xs font-medium bg-[#1B1F4A] hover:bg-[#41478B] border border-white/15 text-[#E8E2D4]">Web</button>
-          <button type="button" data-preset="ai" class="preset-btn px-2.5 py-1 rounded-lg text-xs font-medium bg-[#1B1F4A] hover:bg-[#41478B] border border-white/15 text-[#E8E2D4]">AI</button>
-          <button type="button" data-preset="design" class="preset-btn px-2.5 py-1 rounded-lg text-xs font-medium bg-[#1B1F4A] hover:bg-[#41478B] border border-white/15 text-[#E8E2D4]">Design</button>
-          <button type="button" data-preset="security" class="preset-btn px-2.5 py-1 rounded-lg text-xs font-medium bg-[#1B1F4A] hover:bg-[#41478B] border border-white/15 text-[#E8E2D4]">Security</button>
+          <button type="button" data-preset="code" class="preset-btn px-2.5 py-1 rounded-lg text-xs font-medium bg-[#171A3D] hover:bg-[#41478B] border border-white/15 text-[#E8E2D4]">Code</button>
+          <button type="button" data-preset="design" class="preset-btn px-2.5 py-1 rounded-lg text-xs font-medium bg-[#171A3D] hover:bg-[#41478B] border border-white/15 text-[#E8E2D4]">Design</button>
+          <button type="button" data-preset="ai" class="preset-btn px-2.5 py-1 rounded-lg text-xs font-medium bg-[#171A3D] hover:bg-[#41478B] border border-white/15 text-[#E8E2D4]">AI</button>
+          <button type="button" data-preset="data" class="preset-btn px-2.5 py-1 rounded-lg text-xs font-medium bg-[#171A3D] hover:bg-[#41478B] border border-white/15 text-[#E8E2D4]">Data</button>
+          <button type="button" data-preset="security" class="preset-btn px-2.5 py-1 rounded-lg text-xs font-medium bg-[#171A3D] hover:bg-[#41478B] border border-white/15 text-[#E8E2D4]">Security</button>
+          <button type="button" data-preset="web" class="preset-btn px-2.5 py-1 rounded-lg text-xs font-medium bg-[#171A3D] hover:bg-[#41478B] border border-white/15 text-[#E8E2D4]">Web</button>
         </div>
 
-        <label class="mt-2.5 inline-flex items-center gap-2 text-xs text-[#E8E2D4] cursor-pointer">
-          <input id="invertSkillToggle" type="checkbox" class="rounded accent-[#B57DDA]" />
-          <span>Auto-invert dark logos on dark themes</span>
-        </label>
+        <div class="mt-3 flex flex-wrap items-center gap-4 text-xs text-[#E8E2D4]">
+          <label class="inline-flex items-center gap-2 cursor-pointer">
+            <input id="invertSkillToggle" type="checkbox" class="rounded accent-[#B57DDA]" />
+            <span>Auto-invert dark logo</span>
+          </label>
+          <label class="inline-flex items-center gap-2 cursor-pointer">
+            <input id="punchHoleToggle" type="checkbox" checked class="rounded accent-[#B57DDA]" />
+            <span>Show lanyard punch hole</span>
+          </label>
+        </div>
       </div>
 
       <!-- Side Toggle -->
-      <div class="pt-2 border-t border-white/10 flex flex-wrap items-center justify-between gap-3">
-        <span class="text-xs font-semibold uppercase tracking-wider text-[#AAA0BB]">Preview &amp; Print Side</span>
-        <div class="inline-flex rounded-xl bg-[#1B1F4A] p-1 border border-white/10">
+      <div class="pt-3 border-t border-white/10 flex flex-wrap items-center justify-between gap-3">
+        <span class="text-xs font-semibold uppercase tracking-wider text-[#AAA0BB]">Preview Side</span>
+        <div class="inline-flex rounded-xl bg-[#171A3D] p-1 border border-white/10">
           <button id="sideFrontBtn" type="button" class="px-3 py-1 rounded-lg text-xs font-semibold bg-[#41478B] text-[#FFFFF6]">Front</button>
           <button id="sideBackBtn" type="button" class="px-3 py-1 rounded-lg text-xs font-semibold text-[#AAA0BB] hover:text-[#FFFFF6]">Back</button>
-          <button id="sideBothBtn" type="button" class="px-3 py-1 rounded-lg text-xs font-semibold text-[#AAA0BB] hover:text-[#FFFFF6]">Both (Print)</button>
+          <button id="sideBothBtn" type="button" class="px-3 py-1 rounded-lg text-xs font-semibold text-[#AAA0BB] hover:text-[#FFFFF6]">Both</button>
         </div>
       </div>
     </section>
 
-    <!-- Live Preview Stage -->
+    <!-- Right Live Preview Stage -->
     <section class="print-stage lg:col-span-7 flex flex-col items-center justify-center py-2">
       <div class="no-print mb-3 flex items-center gap-2 text-xs text-[#E8E2D4]/80">
         <span class="inline-block w-2 h-2 rounded-full bg-[#B57DDA]"></span>
@@ -293,17 +317,17 @@
           <!-- FRONT BADGE -->
           <article id="badgeFront" class="badge-a6 theme-french-blue flex flex-col justify-between p-[8.5mm]">
             <div class="badge-grain"></div>
-            <div class="punch-hole"></div>
+            <div id="frontPunchHole" class="punch-hole"></div>
 
-            <!-- AXIUM Watermark -->
-            <div class="pointer-events-none absolute -right-[14mm] top-[24mm] w-[82mm] h-[82mm] opacity-[0.09]">
+            <!-- AXIUM Watermark (proportional) -->
+            <div class="pointer-events-none absolute -right-[14mm] top-[24mm] w-[80mm] h-[80mm] opacity-[0.09]">
               <svg viewBox="0 0 100 100" preserveAspectRatio="xMidYMid meet" class="w-full h-full" fill="currentColor">
                 <path fill-rule="evenodd" d="M 12 18 H 31 A 19 19 0 0 0 69 18 H 88 A 38 38 0 0 1 71 50 A 38 38 0 0 1 88 82 H 69 A 19 19 0 0 0 31 82 H 12 A 38 38 0 0 1 29 50 A 38 38 0 0 1 12 18 Z" />
                 <circle cx="50" cy="76" r="8.5" />
               </svg>
             </div>
 
-            <!-- Top Header -->
+            <!-- Header -->
             <div class="relative z-10 pt-[7mm] flex items-center justify-between gap-3">
               <div class="flex items-center gap-2.5">
                 <div class="w-[9.5mm] h-[9.5mm] shrink-0 flex items-center justify-center">
@@ -313,19 +337,18 @@
                   </svg>
                 </div>
                 <div class="leading-none">
-                  <div class="font-display font-extrabold tracking-[0.18em] text-[4.3mm] uppercase">AXIUM</div>
+                  <div id="badgeClubName" class="font-display font-extrabold tracking-[0.18em] text-[4.3mm] uppercase">AXIUM</div>
                   <div class="text-[2.1mm] tracking-[0.14em] uppercase opacity-75 mt-0.5">CLUB</div>
                 </div>
               </div>
-
               <span id="badgeEventLabel" class="px-2.5 py-1 rounded-full text-[2.2mm] font-bold tracking-[0.16em] uppercase border border-current/25 bg-current/10">
                 WELCOME WEEK
               </span>
             </div>
 
-            <!-- Center -->
+            <!-- Main Content -->
             <div class="relative z-10 my-auto py-4">
-              <div class="text-[2.3mm] font-semibold tracking-[0.2em] uppercase opacity-70 mb-1.5">
+              <div id="badgeRoleLabel" class="text-[2.3mm] font-semibold tracking-[0.2em] uppercase opacity-70 mb-1.5">
                 PARTICIPANT
               </div>
               <h2 id="badgeLearnerName" class="font-display font-extrabold text-[9.5mm] leading-[1.03] tracking-tight break-words">
@@ -344,7 +367,7 @@
                   </p>
                 </div>
 
-                <!-- Skill Logo Container -->
+                <!-- Skill Logo Box -->
                 <div class="shrink-0 w-[21mm] h-[21mm] rounded-[4mm] border border-current/25 bg-current/10 flex items-center justify-center p-[2.8mm]">
                   <img id="skillLogoPreview" alt="Skill logo" class="hidden max-w-full max-h-full object-contain" />
                   <div id="skillLogoPlaceholder" class="text-center leading-tight opacity-70">
@@ -357,7 +380,7 @@
 
             <!-- Footer -->
             <div class="relative z-10 border-t border-current/25 pt-[3.5mm] flex items-center justify-between text-[2.2mm] uppercase tracking-[0.14em]">
-              <span class="font-bold">AXIUM</span>
+              <span id="badgeFooterClub" class="font-bold">AXIUM</span>
               <span id="badgeSerial" class="opacity-80">AXM-WW-001</span>
             </div>
           </article>
@@ -365,7 +388,7 @@
           <!-- BACK BADGE -->
           <article id="badgeBack" class="badge-a6 theme-french-blue hidden flex-col justify-between p-[8.5mm]">
             <div class="badge-grain"></div>
-            <div class="punch-hole"></div>
+            <div id="backPunchHole" class="punch-hole"></div>
 
             <div class="relative z-10 pt-[7mm] flex items-center justify-between text-[2.3mm] uppercase tracking-[0.18em] opacity-75">
               <span id="backEventLabel">WELCOME WEEK</span>
@@ -379,7 +402,7 @@
                   <circle cx="50" cy="76" r="8.5" />
                 </svg>
               </div>
-              <div class="font-display font-extrabold text-[8mm] tracking-[0.22em] uppercase">AXIUM</div>
+              <div id="backClubName" class="font-display font-extrabold text-[8mm] tracking-[0.22em] uppercase">AXIUM</div>
               <p class="mt-2.5 max-w-[74mm] text-[3.2mm] leading-relaxed opacity-80">
                 Official workshop participant pass. Keep this badge for check-in, mentorship sessions, and community access.
               </p>
@@ -395,26 +418,66 @@
     </section>
   </main>
 
-  <!-- Batch Export Modal -->
-  <div id="batchModal" class="no-print fixed inset-0 z-50 hidden items-center justify-center bg-black/70 backdrop-blur-sm p-4">
-    <div class="w-full max-w-lg rounded-2xl bg-[#1B1F4A] border border-[#B57DDA]/40 p-6 shadow-2xl space-y-4">
-      <div class="flex items-center justify-between">
-        <h3 class="font-display font-bold text-lg text-[#FFFFF6]">Batch Export A6 PNGs</h3>
-        <button id="closeBatchBtn" type="button" class="text-xs text-[#AAA0BB] hover:text-[#FFFFF6]">Close</button>
+  <!-- Export Preview Modal (Guaranteed fallback for sandboxed iframes!) -->
+  <div id="exportModal" class="no-print fixed inset-0 z-50 hidden items-center justify-center bg-black/80 backdrop-blur-sm p-4">
+    <div class="w-full max-w-2xl rounded-2xl bg-[#171A3D] border border-[#B57DDA]/50 p-5 sm:p-6 shadow-2xl space-y-4 max-h-[92vh] overflow-y-auto">
+      <div class="flex items-start justify-between gap-3">
+        <div>
+          <h3 id="exportModalTitle" class="font-display font-bold text-lg text-[#FFFFF6]">Your A6 Badge is Ready</h3>
+          <p class="text-xs text-[#E8E2D4]/80 mt-0.5">
+            If automatic download was blocked by your browser or iframe, <strong>right-click the image → Save Image As...</strong> (or long-press on mobile).
+          </p>
+        </div>
+        <button id="closeExportModalBtn" type="button" class="px-2.5 py-1 rounded-lg bg-white/10 hover:bg-white/20 text-xs text-[#FFFFF6]">Close</button>
       </div>
-      <p class="text-xs text-[#E8E2D4]/80">
-        Paste one participant name per line. Each badge will be rendered at 1240 × 1748 px and downloaded sequentially.
-      </p>
-      <textarea id="batchNamesInput" rows="7" placeholder="Yacine Mansouri&#10;Salma Khelifi&#10;Omar Haddad"
-        class="w-full rounded-xl bg-[#12152E] border border-white/15 px-3.5 py-2.5 text-sm text-[#FFFFF6] focus:outline-none focus:border-[#B57DDA]"></textarea>
 
-      <div class="flex items-center justify-between gap-3">
+      <div class="bg-[#0F122B] rounded-xl p-3 flex items-center justify-center border border-white/10">
+        <img id="exportModalImg" alt="Rendered A6 badge PNG" class="max-h-[55vh] w-auto rounded-lg shadow-lg" />
+      </div>
+
+      <div class="flex flex-wrap items-center justify-between gap-2 pt-1">
+        <span id="exportModalStatus" class="text-xs text-[#B57DDA] font-medium">High-res A6 PNG generated (1240×1748 px)</span>
+        <div class="flex flex-wrap gap-2">
+          <a id="exportModalDownloadLink" href="#" download="axium-badge-a6.png"
+            class="px-3.5 py-2 rounded-xl bg-[#B57DDA] hover:bg-[#c392e4] text-[#171A3D] font-bold text-xs sm:text-sm transition">
+            Download PNG
+          </a>
+          <button id="copyImageBtn" type="button"
+            class="px-3.5 py-2 rounded-xl bg-[#41478B] hover:bg-[#5259a6] text-[#FFFFF6] font-semibold text-xs sm:text-sm transition">
+            Copy Image
+          </button>
+          <button id="modalPrintBtn" type="button"
+            class="px-3.5 py-2 rounded-xl bg-[#FFFFF6] hover:bg-[#E8E2D4] text-[#171A3D] font-semibold text-xs sm:text-sm transition">
+            Print / Save PDF
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Batch Export Gallery Modal -->
+  <div id="batchModal" class="no-print fixed inset-0 z-50 hidden items-center justify-center bg-black/80 backdrop-blur-sm p-4">
+    <div class="w-full max-w-4xl rounded-2xl bg-[#171A3D] border border-[#B57DDA]/45 p-5 sm:p-6 shadow-2xl space-y-4 max-h-[92vh] overflow-y-auto">
+      <div class="flex items-center justify-between">
+        <div>
+          <h3 class="font-display font-bold text-lg text-[#FFFFF6]">Batch A6 Badge Gallery</h3>
+          <p class="text-xs text-[#E8E2D4]/80">Paste one learner name per line to render individual downloadable A6 PNG cards.</p>
+        </div>
+        <button id="closeBatchBtn" type="button" class="px-2.5 py-1 rounded-lg bg-white/10 hover:bg-white/20 text-xs text-[#FFFFF6]">Close</button>
+      </div>
+
+      <textarea id="batchNamesInput" rows="4" placeholder="Yacine Mansouri&#10;Salma Khelifi&#10;Omar Haddad"
+        class="w-full rounded-xl bg-[#10132C] border border-white/15 px-3.5 py-2.5 text-sm text-[#FFFFF6] focus:outline-none focus:border-[#B57DDA]"></textarea>
+
+      <div class="flex flex-wrap items-center justify-between gap-3">
         <span id="batchProgress" class="text-xs text-[#B57DDA] font-medium">Idle</span>
-        <button id="startBatchBtn" type="button"
-          class="px-4 py-2 rounded-xl bg-[#B57DDA] hover:bg-[#c392e4] text-[#1B1F4A] font-semibold text-sm transition">
-          Download All A6 PNGs
+        <button id="generateBatchBtn" type="button"
+          class="px-4 py-2 rounded-xl bg-[#B57DDA] hover:bg-[#c392e4] text-[#171A3D] font-bold text-sm transition">
+          Generate All Badges
         </button>
       </div>
+
+      <div id="batchGalleryGrid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4 pt-2"></div>
     </div>
   </div>
 
@@ -423,19 +486,28 @@
       const learnerNameInput = document.getElementById('learnerNameInput');
       const workshopTitleInput = document.getElementById('workshopTitleInput');
       const eventLabelInput = document.getElementById('eventLabelInput');
+      const clubNameInput = document.getElementById('clubNameInput');
+      const roleLabelInput = document.getElementById('roleLabelInput');
       const skillLogoInput = document.getElementById('skillLogoInput');
       const dropZone = document.getElementById('dropZone');
       const clearSkillBtn = document.getElementById('clearSkillBtn');
       const invertSkillToggle = document.getElementById('invertSkillToggle');
+      const punchHoleToggle = document.getElementById('punchHoleToggle');
 
       const badgeLearnerName = document.getElementById('badgeLearnerName');
       const badgeWorkshopTitle = document.getElementById('badgeWorkshopTitle');
       const badgeEventLabel = document.getElementById('badgeEventLabel');
+      const badgeClubName = document.getElementById('badgeClubName');
+      const badgeFooterClub = document.getElementById('badgeFooterClub');
+      const backClubName = document.getElementById('backClubName');
+      const badgeRoleLabel = document.getElementById('badgeRoleLabel');
       const backEventLabel = document.getElementById('backEventLabel');
       const badgeSerial = document.getElementById('badgeSerial');
       const backSerial = document.getElementById('backSerial');
       const skillLogoPreview = document.getElementById('skillLogoPreview');
       const skillLogoPlaceholder = document.getElementById('skillLogoPlaceholder');
+      const frontPunchHole = document.getElementById('frontPunchHole');
+      const backPunchHole = document.getElementById('backPunchHole');
 
       const badgeFront = document.getElementById('badgeFront');
       const badgeBack = document.getElementById('badgeBack');
@@ -447,43 +519,63 @@
       const sideBackBtn = document.getElementById('sideBackBtn');
       const sideBothBtn = document.getElementById('sideBothBtn');
 
+      const exportModal = document.getElementById('exportModal');
+      const exportModalTitle = document.getElementById('exportModalTitle');
+      const exportModalImg = document.getElementById('exportModalImg');
+      const exportModalStatus = document.getElementById('exportModalStatus');
+      const exportModalDownloadLink = document.getElementById('exportModalDownloadLink');
+      const closeExportModalBtn = document.getElementById('closeExportModalBtn');
+      const copyImageBtn = document.getElementById('copyImageBtn');
+      const modalPrintBtn = document.getElementById('modalPrintBtn');
+
       const batchModal = document.getElementById('batchModal');
       const openBatchBtn = document.getElementById('openBatchBtn');
       const closeBatchBtn = document.getElementById('closeBatchBtn');
       const batchNamesInput = document.getElementById('batchNamesInput');
-      const startBatchBtn = document.getElementById('startBatchBtn');
+      const generateBatchBtn = document.getElementById('generateBatchBtn');
       const batchProgress = document.getElementById('batchProgress');
+      const batchGalleryGrid = document.getElementById('batchGalleryGrid');
 
       let currentTheme = 'theme-french-blue';
       let currentSide = 'front';
       let skillDataUrl = '';
       let activeNumber = 1;
+      let lastExportBlob = null;
+      let lastObjectUrl = null;
 
       // Preset SVG icons encoded as safe data URLs
       const presetSvgs = {
-        web: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke="#FFFFF6" stroke-width="4"><circle cx="32" cy="32" r="24"/><ellipse cx="32" cy="32" rx="11" ry="24"/><line x1="8" y1="32" x2="56" y2="32"/></svg>`,
-        ai: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke="#FFFFF6" stroke-width="4"><rect x="16" y="16" width="32" height="32" rx="6"/><circle cx="32" cy="32" r="6"/><path d="M32 6v10M32 48v10M6 32h10M48 32h10"/></svg>`,
-        design: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke="#FFFFF6" stroke-width="4"><path d="M32 8l18 24-18 24-18-24z"/><circle cx="32" cy="32" r="5"/></svg>`,
-        security: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke="#FFFFF6" stroke-width="4"><path d="M32 8l20 8v16c0 13-8.5 21-20 24-11.5-3-20-11-20-24V16z"/><path d="M24 32l6 6 11-11"/></svg>`
+        code: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke="#FFFFF6" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 18 8 32 22 46"/><polyline points="42 18 56 32 42 46"/><line x1="36" y1="14" x2="28" y2="50"/></svg>`,
+        design: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke="#FFFFF6" stroke-width="4.5" stroke-linejoin="round"><path d="M32 8l18 24-18 24-18-24z"/><circle cx="32" cy="32" r="5"/></svg>`,
+        ai: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke="#FFFFF6" stroke-width="4.5"><rect x="16" y="16" width="32" height="32" rx="6"/><circle cx="32" cy="32" r="6"/><path d="M32 6v10M32 48v10M6 32h10M48 32h10"/></svg>`,
+        data: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke="#FFFFF6" stroke-width="4.5" stroke-linecap="round"><line x1="16" y1="50" x2="16" y2="30"/><line x1="32" y1="50" x2="32" y2="14"/><line x1="48" y1="50" x2="48" y2="24"/><line x1="8" y1="50" x2="56" y2="50"/></svg>`,
+        security: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke="#FFFFF6" stroke-width="4.5" stroke-linejoin="round"><path d="M32 8l20 8v16c0 13-8.5 21-20 24-11.5-3-20-11-20-24V16z"/><path d="M24 32l6 6 11-11"/></svg>`,
+        web: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke="#FFFFF6" stroke-width="4.5"><circle cx="32" cy="32" r="24"/><ellipse cx="32" cy="32" rx="11" ry="24"/><line x1="8" y1="32" x2="56" y2="32"/></svg>`
       };
 
       function setStatus(msg, isError) {
         statusToast.textContent = msg;
         statusToast.className = isError
           ? 'text-xs font-medium px-2.5 py-1 rounded-lg bg-rose-950/80 text-rose-200 border border-rose-400/40'
-          : 'text-xs font-medium px-2.5 py-1 rounded-lg bg-[#1B1F4A] text-[#B57DDA] border border-[#B57DDA]/30';
+          : 'text-xs font-medium px-2.5 py-1 rounded-lg bg-[#171A3D] text-[#B57DDA] border border-[#B57DDA]/30';
       }
 
       function syncBadgeText() {
         const name = learnerNameInput.value.trim() || 'Participant Name';
         const workshop = workshopTitleInput.value.trim() || 'Workshop Title';
         const eventText = (eventLabelInput.value.trim() || 'WELCOME WEEK').toUpperCase();
+        const clubText = (clubNameInput.value.trim() || 'AXIUM').toUpperCase();
+        const roleText = (roleLabelInput.value.trim() || 'PARTICIPANT').toUpperCase();
         const serial = `AXM-WW-${String(activeNumber).padStart(3, '0')}`;
 
         badgeLearnerName.textContent = name;
         badgeWorkshopTitle.textContent = workshop;
         badgeEventLabel.textContent = eventText;
         backEventLabel.textContent = eventText;
+        badgeClubName.textContent = clubText;
+        badgeFooterClub.textContent = clubText;
+        backClubName.textContent = clubText;
+        badgeRoleLabel.textContent = roleText;
         badgeSerial.textContent = serial;
         backSerial.textContent = serial;
 
@@ -495,7 +587,7 @@
       function applyTheme(themeClass) {
         currentTheme = themeClass;
         [badgeFront, badgeBack].forEach((el) => {
-          el.classList.remove('theme-french-blue', 'theme-lavender-glow', 'theme-bone-minimal');
+          el.classList.remove('theme-french-blue', 'theme-lavender-glow', 'theme-porcelain-light');
           el.classList.add(themeClass);
         });
 
@@ -503,14 +595,14 @@
           const active = btn.dataset.theme === themeClass;
           btn.className = active
             ? 'theme-btn px-2.5 py-2 rounded-xl text-xs font-semibold border border-[#B57DDA] bg-[#41478B] text-[#FFFFF6] transition'
-            : 'theme-btn px-2.5 py-2 rounded-xl text-xs font-semibold border border-white/15 bg-[#1B1F4A] text-[#E8E2D4] hover:border-[#B57DDA]/60 transition';
+            : 'theme-btn px-2.5 py-2 rounded-xl text-xs font-semibold border border-white/15 bg-[#171A3D] text-[#E8E2D4] hover:border-[#B57DDA]/60 transition';
         });
 
         updateSkillTint();
       }
 
       function updateSkillTint() {
-        const invert = invertSkillToggle.checked && currentTheme !== 'theme-bone-minimal';
+        const invert = invertSkillToggle.checked && currentTheme !== 'theme-porcelain-light';
         skillLogoPreview.style.filter = invert ? 'brightness(0) invert(1)' : 'none';
       }
 
@@ -537,6 +629,12 @@
         };
         reader.onerror = () => setStatus('Failed to read uploaded logo', true);
         reader.readAsDataURL(file);
+      }
+
+      function updatePunchHoles() {
+        const show = punchHoleToggle.checked;
+        frontPunchHole.classList.toggle('hidden', !show);
+        backPunchHole.classList.toggle('hidden', !show);
       }
 
       function setSide(mode) {
@@ -570,8 +668,11 @@
         const totalW = isBoth ? cardW * 2 + 24 : cardW;
         const availW = Math.max(240, scaleWrapper.parentElement.clientWidth - 16);
         const scale = Math.min(1, availW / totalW);
+        scaleWrapper.style.transform = `scale(${scale})`;
+      }
+
+      // Exact AXIUM geometric mark on Canvas 2D with strict uniform scaling
       function drawAxiumMarkCanvas(ctx, x, y, boxWidth, boxHeight, color) {
-        // Strict uniform scaling anchored at center (xMidYMid meet) so the mark never deforms
         const size = Math.min(boxWidth, boxHeight);
         const offsetX = x + (boxWidth - size) / 2;
         const offsetY = y + (boxHeight - size) / 2;
@@ -600,8 +701,8 @@
         });
       }
 
-      // Pure HTML5 Canvas 2D A6 renderer (1240 x 1748 px)
-      async function renderA6Canvas(side, overrideName) {
+      // Pure HTML5 Canvas 2D A6 renderer (1240 x 1748 px at 300 DPI)
+      async function renderA6Canvas(side, overrideName, indexOverride) {
         const W = 1240;
         const H = 1748;
         const canvas = document.createElement('canvas');
@@ -613,8 +714,8 @@
         const grad = ctx.createLinearGradient(0, 0, W, H);
         if (currentTheme === 'theme-french-blue') {
           grad.addColorStop(0, '#41478B');
-          grad.addColorStop(0.55, '#2B3066');
-          grad.addColorStop(1, '#1B1F4A');
+          grad.addColorStop(0.55, '#2A2F63');
+          grad.addColorStop(1, '#171A3D');
         } else if (currentTheme === 'theme-lavender-glow') {
           grad.addColorStop(0, '#B57DDA');
           grad.addColorStop(0.55, '#7C6AB0');
@@ -628,20 +729,22 @@
         ctx.fillStyle = grad;
         ctx.fillRect(0, 0, W, H);
 
-        // Soft lavender sheen
+        // Soft lavender radial sheen
         const glow = ctx.createRadialGradient(W * 0.84, H * 0.16, 40, W * 0.84, H * 0.16, 680);
-        glow.addColorStop(0, currentTheme === 'theme-bone-minimal' ? 'rgba(181,125,218,0.22)' : 'rgba(181,125,218,0.36)');
+        glow.addColorStop(0, currentTheme === 'theme-porcelain-light' ? 'rgba(181,125,218,0.22)' : 'rgba(181,125,218,0.36)');
         glow.addColorStop(1, 'transparent');
         ctx.fillStyle = glow;
         ctx.fillRect(0, 0, W, H);
 
-        // Punch hole guide
-        ctx.save();
-        ctx.fillStyle = '#1B1F4A';
-        ctx.beginPath();
-        ctx.arc(W / 2, 95, 44, 0, Math.PI * 2);
-        ctx.fill();
-        ctx.restore();
+        // Optional lanyard punch hole
+        if (punchHoleToggle.checked) {
+          ctx.save();
+          ctx.fillStyle = '#171A3D';
+          ctx.beginPath();
+          ctx.arc(W / 2, 95, 44, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.restore();
+        }
 
         // Watermark
         ctx.save();
@@ -650,13 +753,16 @@
         ctx.restore();
 
         const eventText = (eventLabelInput.value.trim() || 'WELCOME WEEK').toUpperCase();
-        const serialText = `AXM-WW-${String(activeNumber).padStart(3, '0')}`;
+        const clubText = (clubNameInput.value.trim() || 'AXIUM').toUpperCase();
+        const roleText = (roleLabelInput.value.trim() || 'PARTICIPANT').toUpperCase();
+        const num = typeof indexOverride === 'number' ? indexOverride : activeNumber;
+        const serialText = `AXM-WW-${String(num).padStart(3, '0')}`;
 
         if (side === 'front') {
           drawAxiumMarkCanvas(ctx, 100, 155, 108, 108, textColor);
           ctx.fillStyle = textColor;
           ctx.font = '800 48px "Space Grotesk", Inter, sans-serif';
-          ctx.fillText('AXIUM', 228, 206);
+          ctx.fillText(clubText, 228, 206);
           ctx.globalAlpha = 0.75;
           ctx.font = '600 22px Inter, sans-serif';
           ctx.fillText('CLUB', 230, 242);
@@ -670,7 +776,7 @@
           const name = (overrideName || learnerNameInput.value.trim() || 'Participant Name');
           ctx.globalAlpha = 0.72;
           ctx.font = '700 26px Inter, sans-serif';
-          ctx.fillText('PARTICIPANT', 100, 620);
+          ctx.fillText(roleText, 100, 620);
           ctx.globalAlpha = 1;
 
           const nameSize = name.length > 22 ? 78 : name.length > 15 ? 96 : 112;
@@ -704,14 +810,13 @@
               const img = await loadImageSafe(skillDataUrl);
               if (img) {
                 ctx.save();
-                if (invertSkillToggle.checked && currentTheme !== 'theme-bone-minimal') {
+                if (invertSkillToggle.checked && currentTheme !== 'theme-porcelain-light') {
                   ctx.filter = 'brightness(0) invert(1)';
                 }
                 ctx.drawImage(img, boxX + 28, boxY + 28, 194, 194);
                 ctx.restore();
               }
             } catch (e) {
-              // Fallback if an SVG lacks explicit dimensions
               ctx.fillStyle = textColor;
               ctx.font = '700 28px Inter, sans-serif';
               ctx.fillText('SKILL', boxX + 82, boxY + 135);
@@ -722,7 +827,7 @@
           ctx.fillRect(100, H - 265, W - 200, 3);
           ctx.globalAlpha = 1;
           ctx.font = '700 32px Inter, sans-serif';
-          ctx.fillText('AXIUM', 100, H - 175);
+          ctx.fillText(clubText, 100, H - 175);
           ctx.textAlign = 'right';
           ctx.fillText(serialText, W - 100, H - 175);
           ctx.textAlign = 'left';
@@ -737,42 +842,98 @@
           drawAxiumMarkCanvas(ctx, (W - 380) / 2, 540, 380, 380, textColor);
           ctx.textAlign = 'center';
           ctx.font = '800 84px "Space Grotesk", Inter, sans-serif';
-          ctx.fillText('AXIUM', W / 2, 1045);
+          ctx.fillText(clubText, W / 2, 1045);
           ctx.globalAlpha = 0.82;
           ctx.font = '500 34px Inter, sans-serif';
-          ctx.fillText('Welcome Week Official Participant Pass', W / 2, 1125);
+          ctx.fillText(`${eventText} Official Participant Pass`, W / 2, 1125);
           ctx.textAlign = 'left';
         }
 
         return canvas;
       }
 
-      async function exportSinglePng(side, overrideName, indexOverride) {
+      async function renderBothSideBySideCanvas() {
+        const front = await renderA6Canvas('front');
+        const back = await renderA6Canvas('back');
+        const gap = 60;
+        const combined = document.createElement('canvas');
+        combined.width = front.width * 2 + gap;
+        combined.height = front.height;
+        const ctx = combined.getContext('2d');
+        ctx.fillStyle = '#171A3D';
+        ctx.fillRect(0, 0, combined.width, combined.height);
+        ctx.drawImage(front, 0, 0);
+        ctx.drawImage(back, front.width + gap, 0);
+        return combined;
+      }
+
+      function canvasToBlobAsync(canvas) {
+        return new Promise((resolve) => {
+          try {
+            canvas.toBlob((blob) => resolve(blob || null), 'image/png');
+          } catch (e) {
+            resolve(null);
+          }
+        });
+      }
+
+      // Reliable multi-fallback export: toBlob download + instant Export Preview Modal
+      async function exportCanvasWithFallback(canvas, filename, titleLabel) {
+        const dataUrl = canvas.toDataURL('image/png');
+        const blob = await canvasToBlobAsync(canvas);
+        lastExportBlob = blob;
+
+        if (lastObjectUrl) {
+          URL.revokeObjectURL(lastObjectUrl);
+          lastObjectUrl = null;
+        }
+        const downloadHref = blob ? (lastObjectUrl = URL.createObjectURL(blob)) : dataUrl;
+
+        // Primary attempt: programmatic <a download>
         try {
-          const prevNum = activeNumber;
-          if (typeof indexOverride === 'number') activeNumber = indexOverride;
-          const canvas = await renderA6Canvas(side, overrideName);
-          activeNumber = prevNum;
-
-          const rawName = overrideName || learnerNameInput.value.trim() || 'participant';
-          const slug = rawName.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'participant';
-          const dataUrl = canvas.toDataURL('image/png');
-
           const a = document.createElement('a');
-          a.download = `axium-badge-${slug}-${side}-a6.png`;
-          a.href = dataUrl;
+          a.href = downloadHref;
+          a.download = filename;
           document.body.appendChild(a);
           a.click();
-          a.remove();
+          setTimeout(() => a.remove(), 300);
+        } catch (err) {
+          // Silently continue to modal fallback below
+        }
 
-          setStatus(`Exported ${side.toUpperCase()} A6 PNG`);
+        // Secondary guaranteed fallback: always open Export Preview Modal
+        exportModalTitle.textContent = titleLabel;
+        exportModalImg.src = dataUrl;
+        exportModalDownloadLink.href = downloadHref;
+        exportModalDownloadLink.download = filename;
+        exportModalStatus.textContent = `Ready: ${filename} (${canvas.width}×${canvas.height} px)`;
+        exportModal.classList.remove('hidden');
+        exportModal.classList.add('flex');
+        setStatus(`Export ready: ${filename}`);
+      }
+
+      async function handleExport(mode) {
+        const rawName = learnerNameInput.value.trim() || 'participant';
+        const slug = rawName.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'participant';
+        try {
+          setStatus('Rendering high-res A6 PNG...');
+          if (mode === 'front') {
+            const c = await renderA6Canvas('front');
+            await exportCanvasWithFallback(c, `axium-badge-${slug}-front-a6.png`, 'Front A6 Badge Ready');
+          } else if (mode === 'back') {
+            const c = await renderA6Canvas('back');
+            await exportCanvasWithFallback(c, `axium-badge-${slug}-back-a6.png`, 'Back A6 Badge Ready');
+          } else {
+            const c = await renderBothSideBySideCanvas();
+            await exportCanvasWithFallback(c, `axium-badge-${slug}-both-a6.png`, 'Front & Back A6 Ready');
+          }
         } catch (err) {
           setStatus(`Export error: ${err && err.message ? err.message : 'Canvas failed'}`, true);
         }
       }
 
       // Listeners
-      [learnerNameInput, workshopTitleInput, eventLabelInput].forEach((el) => {
+      [learnerNameInput, workshopTitleInput, eventLabelInput, clubNameInput, roleLabelInput].forEach((el) => {
         el.addEventListener('input', syncBadgeText);
       });
 
@@ -805,6 +966,7 @@
       });
 
       invertSkillToggle.addEventListener('change', updateSkillTint);
+      punchHoleToggle.addEventListener('change', updatePunchHoles);
 
       document.querySelectorAll('.theme-btn').forEach((btn) => {
         btn.addEventListener('click', () => applyTheme(btn.dataset.theme));
@@ -814,9 +976,29 @@
       sideBackBtn.addEventListener('click', () => setSide('back'));
       sideBothBtn.addEventListener('click', () => setSide('both'));
 
-      document.getElementById('exportFrontBtn').addEventListener('click', () => exportSinglePng('front'));
-      document.getElementById('exportBackBtn').addEventListener('click', () => exportSinglePng('back'));
+      document.getElementById('exportFrontBtn').addEventListener('click', () => handleExport('front'));
+      document.getElementById('exportBackBtn').addEventListener('click', () => handleExport('back'));
+      document.getElementById('exportBothBtn').addEventListener('click', () => handleExport('both'));
       document.getElementById('printPdfBtn').addEventListener('click', () => window.print());
+      modalPrintBtn.addEventListener('click', () => window.print());
+
+      closeExportModalBtn.addEventListener('click', () => {
+        exportModal.classList.add('hidden');
+        exportModal.classList.remove('flex');
+      });
+
+      copyImageBtn.addEventListener('click', async () => {
+        try {
+          if (lastExportBlob && navigator.clipboard && window.ClipboardItem) {
+            await navigator.clipboard.write([new ClipboardItem({ 'image/png': lastExportBlob })]);
+            exportModalStatus.textContent = 'Copied PNG to clipboard!';
+          } else {
+            exportModalStatus.textContent = 'Clipboard API unavailable — right-click the image to copy/save.';
+          }
+        } catch (err) {
+          exportModalStatus.textContent = 'Copy blocked in iframe — right-click the image to save.';
+        }
+      });
 
       openBatchBtn.addEventListener('click', () => {
         batchModal.classList.remove('hidden');
@@ -827,26 +1009,46 @@
         batchModal.classList.remove('flex');
       });
 
-      startBatchBtn.addEventListener('click', async () => {
+      generateBatchBtn.addEventListener('click', async () => {
         const names = batchNamesInput.value.split(/\r?\n/).map((s) => s.trim()).filter(Boolean);
         if (!names.length) {
-          batchProgress.textContent = 'Paste at least one name.';
+          batchProgress.textContent = 'Paste at least one participant name.';
           return;
         }
-        startBatchBtn.disabled = true;
+        generateBatchBtn.disabled = true;
+        batchGalleryGrid.innerHTML = '';
+
         for (let i = 0; i < names.length; i++) {
-          batchProgress.textContent = `Exporting ${i + 1} of ${names.length}: ${names[i]}`;
-          await exportSinglePng('front', names[i], i + 1);
-          await new Promise((r) => setTimeout(r, 220));
+          const name = names[i];
+          batchProgress.textContent = `Rendering ${i + 1} of ${names.length}: ${name}`;
+          const canvas = await renderA6Canvas('front', name, i + 1);
+          const dataUrl = canvas.toDataURL('image/png');
+          const slug = name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || `badge-${i + 1}`;
+
+          const card = document.createElement('div');
+          card.className = 'rounded-xl bg-[#10132C] border border-white/10 p-3 flex flex-col gap-2.5';
+          card.innerHTML = `
+            <img src="${dataUrl}" alt="${name}" class="w-full h-auto rounded-lg shadow" />
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-xs font-semibold text-[#FFFFF6] truncate">${name}</span>
+              <a href="${dataUrl}" download="axium-badge-${slug}-a6.png"
+                class="shrink-0 px-2.5 py-1 rounded-lg bg-[#B57DDA] hover:bg-[#c392e4] text-[#171A3D] text-[11px] font-bold">
+                Save PNG
+              </a>
+            </div>
+          `;
+          batchGalleryGrid.appendChild(card);
         }
-        batchProgress.textContent = `Done (${names.length} badges exported).`;
-        startBatchBtn.disabled = false;
+
+        batchProgress.textContent = `Done! ${names.length} badges ready below.`;
+        generateBatchBtn.disabled = false;
       });
 
       window.addEventListener('resize', updateResponsiveScale);
 
       syncBadgeText();
       applyTheme(currentTheme);
+      updatePunchHoles();
       setSide('front');
       updateResponsiveScale();
     })();
